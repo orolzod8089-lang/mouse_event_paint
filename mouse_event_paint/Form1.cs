@@ -502,7 +502,7 @@ private void Form1_MouseMove(
                     }
                 }
             }
-            // Curve-ийн урьдчилсан дүрслэл
+            //// Curve-ийн урьдчилсан дүрслэл
             if (drawCurve && draw && curvePoints.Count >= 2)
             {
                 using (Pen curvePen = new Pen(penColor, penWidth))
