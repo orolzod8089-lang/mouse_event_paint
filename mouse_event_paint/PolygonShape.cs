@@ -11,8 +11,8 @@ namespace mouse_event_paint
         {
             Points = points;
         }
-        ///
-
+        //
+        //
         public override void Draw(Graphics g)
         {
             if (Points.Length >= 3)
